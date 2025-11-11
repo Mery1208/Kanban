@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tablero Kanban</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Kanban</h1>
+    <section class="tablero">
+        <!-- Todo -->
+        <article class="columna">
+            <div class="columna-header">
+                <h2>Todo</h2>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-contenido">Tarea de servidor</div>
+                <button class="btn-eliminar">×</button>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-contenido">Tarea de despliegue</div>
+                <button class="btn-eliminar">×</button>
+            </div>
+            <button class="btn-agregar">Añadir tarjeta</button>
+        </article>
+
+        <!-- Doing -->
+        <article class="columna">
+            <div class="columna-header">
+                <h2>Doing</h2>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-contenido">PDF de cliente</div>
+                <button class="btn-eliminar">×</button>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-contenido">Tarea crafteo cliente</div>
+                <button class="btn-eliminar">×</button>
+            </div>
+            <button class="btn-agregar-simple">+ Añade una tarjeta</button>
+        </article>
+
+        <!-- Done -->
+        <article class="columna">
+            <div class="columna-header">
+                <h2>Done</h2>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-contenido">Trabajo de digitalización</div>
+                <button class="btn-eliminar">×</button>
+            </div>
+            <button class="btn-agregar-simple">+ Añade una tarjeta</button>
+        </article>
+    </section>
+</body>
+</html>
